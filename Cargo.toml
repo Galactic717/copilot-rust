@@ -14,16 +14,16 @@ path = "src/main.rs"
 
 [dependencies]
 eframe = { version = "0.37", features = ["glow"] }
-rusqlite = { version = "0.41", features = ["bundled"] }
-reqwest = { version = "0.12", features = ["json", "stream", "multipart"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
+reqwest = { version = "0.13", features = ["json", "stream", "multipart"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
 tokio-util = "0.7"
 futures-util = "0.3"
 bytes = "1"
 cpal = "0.18"
-tray-icon = "0.26"
-global-hotkey = "0.9"
-rfd = "0.17"
+tray-icon = "0.27"
+global-hotkey = "0.10"
+rfd = "0.18"
 image = { version = "0.25", default-features = false, features = ["png"] }
 pdf-extract = "0.12"
 zip = { version = "9", default-features = false, features = ["deflate"] }
